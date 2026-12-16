@@ -3,12 +3,17 @@ import { createRoot } from 'react-dom/client'
 //import './index.css'
 //import App from './App.jsx'
 //import FecthAsyncAwait from './component/FecthAsyncAwait'
-//import FetchData from './component/FetchData'
+//import FetchData from './component/FetchData2
 //import FetchProducts from "./component/FetchProducts"
-import FetchProductcAwait from "./component/FetchProductcAwait"
+//import FetchProductcAwait from "./component/FetchProductcAwait"
+//import FetchApiAsyncAwait2 from "./component/FetchApiAsyncAwait"
+//import Rev24 from "./reviewApp/Rev24"
+import App32 from "./component/props32/App32"
 
 createRoot(document.getElementById('root')).render(
-
-    <FetchProductcAwait/>
-  
+    <>
+     {/* <Rev24/> */}
+   <App32/>
+    </>
+   
 )
