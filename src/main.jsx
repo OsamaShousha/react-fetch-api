@@ -8,12 +8,12 @@ import { createRoot } from 'react-dom/client'
 //import FetchProductcAwait from "./component/FetchProductcAwait"
 //import FetchApiAsyncAwait2 from "./component/FetchApiAsyncAwait"
 //import Rev24 from "./reviewApp/Rev24"
-import App32 from "./component/props32/App32"
+import App36 from "./component/props36/App36"
 
 createRoot(document.getElementById('root')).render(
     <>
      {/* <Rev24/> */}
-   <App32/>
+   <App36/>
     </>
    
 )

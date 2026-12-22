@@ -1,0 +1,51 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+.app{
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+   gap: 20px;
+}
+
+.card{
+    border:1px solid rgb(201, 197, 210);
+    border-radius: 10px;
+    padding: 30px;
+    transition: all 0.400s;
+    box-shadow: 12px 6px 6px -1px rgb(0,0,1);
+    width: auto;
+    height: auto;
+    
+   
+
+}
+
+.list{
+    list-style: none;
+    display: flex;
+    gap:20px;
+   
+}
+
+.list a{
+    color:white;
+    text-decoration: none;
+}
+
+
+.button{
+    margin-bottom: 20px;
+}
+.header{
+    display: flex;
+    justify-content: space-around;
+    background-color: #222;
+    color:white;
+    height: 90px;
+    align-items: center;
+  
+}

@@ -1,0 +1,200 @@
+.file-browser {
+  display: flex;
+  min-height: 100vh;
+  max-width: 1200px;
+  margin: 0 auto;
+  color: #20232b;
+  background: #f8f9fb;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.folder-sidebar {
+  flex: 0 0 240px;
+  padding: 32px 16px;
+  border-right: 1px solid #e3e6ec;
+  background: #fff;
+}
+
+.sidebar-label {
+  margin: 0 0 16px;
+  color: #737b89;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.folder-list {
+  display: grid;
+  gap: 4px;
+}
+
+.folder-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 7px;
+  color: #454c58;
+  background: transparent;
+  font: inherit;
+  text-align: left;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+
+.folder-button:hover {
+  background: #f2f4f8;
+}
+
+.folder-button.is-selected {
+  color: #2458c6;
+  background: #edf3ff;
+  font-weight: 600;
+}
+
+.folder-icon {
+  position: relative;
+  width: 16px;
+  height: 11px;
+  flex: 0 0 16px;
+  border: 1.5px solid currentColor;
+  border-radius: 2px;
+}
+
+.folder-icon::before {
+  position: absolute;
+  top: -5px;
+  left: -1px;
+  width: 7px;
+  height: 4px;
+  border: 1.5px solid currentColor;
+  border-bottom: 0;
+  border-radius: 2px 2px 0 0;
+  content: "";
+}
+
+.file-content {
+  min-width: 0;
+  flex: 1;
+  padding: 36px;
+}
+
+.content-header {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.content-header .sidebar-label {
+  display: none;
+}
+
+.content-header h1 {
+  margin: 0;
+  color: #20232b;
+  font-size: 26px;
+  font-weight: 650;
+  text-transform: capitalize;
+}
+
+.file-count {
+  color: #737b89;
+  font-size: 14px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 18px;
+}
+
+.product-card {
+  overflow: hidden;
+  border: 1px solid #e3e6ec;
+  border-radius: 10px;
+  background: #fff;
+  text-align: left;
+}
+
+.product-image {
+  display: block;
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  background: #f2f4f8;
+}
+
+.product-details {
+  padding: 12px 14px 14px;
+}
+
+.file-name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: #353b46;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.file-icon {
+  width: 11px;
+  height: 14px;
+  flex: 0 0 11px;
+  border: 1.5px solid #8992a1;
+  border-radius: 2px;
+}
+
+.product-price {
+  margin: 8px 0 0 19px;
+  color: #737b89;
+  font-size: 13px;
+}
+
+.status-message {
+  color: #555e6c;
+}
+
+.error-message {
+  color: #b42318;
+}
+
+@media (max-width: 640px) {
+  .file-browser {
+    display: block;
+  }
+
+  .folder-sidebar {
+    padding: 20px 16px;
+    border-right: 0;
+    border-bottom: 1px solid #e3e6ec;
+  }
+
+  .folder-list {
+    display: flex;
+    overflow-x: auto;
+  }
+
+  .folder-button {
+    width: auto;
+    flex: 0 0 auto;
+  }
+
+  .file-content {
+    padding: 24px 16px;
+  }
+
+  .content-header .sidebar-label {
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .content-header {
+    display: block;
+  }
+}

@@ -1,0 +1,79 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+.img{
+    width: 150px;
+    height: 150px;
+    display: block;
+    margin:0 auto;
+    border-radius: 15px;
+    transition: transform 0.2s;
+}
+
+img:hover{
+  transform: scale(1.05);
+
+}
+
+.card{
+    width: 220px;
+   padding:15px;
+    border: 1px solid  rgb(234, 240, 240);
+    border-radius: 15px;
+}
+
+.app{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap:20px;
+
+}
+
+.filter{
+    margin-bottom:  10px;
+}
+
+.twoButtons{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  gap:10px;
+  margin: 20px 0;
+   width: 35px;
+   height: 35px;
+
+}
+
+.header{
+    height: 90px;
+    display: flex;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:50px;
+}
+
+.headerInApp, .footerInApp{
+    background-color: #222;
+    color: white;
+}
+
+.list {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+   
+}
+
+.list li a{
+   
+    color: white;
+    text-decoration: none;
+
+
+}
