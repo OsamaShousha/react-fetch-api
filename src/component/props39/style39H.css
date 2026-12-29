@@ -1,0 +1,23 @@
+.header , .foo{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 90px;
+    margin: 10px;
+}
+.list{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+
+}
+.list li a{
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+}
+.input{
+    height: 50px;
+    margin: 20px 50%;
+    
+}

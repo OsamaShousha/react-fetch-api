@@ -1,0 +1,60 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #222;
+  color:white
+}
+
+.app{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    
+    gap: 20px;
+
+}
+
+.img{
+    width: 200px;
+    height: 200px;
+   
+}
+
+.card{
+    width: 320px;
+   
+    border:1px solid white;
+    border-radius: 15px;
+    padding: 30px;
+   
+}
+
+.card:hover{
+     transform : scale(1.03); 
+}
+
+.btn{
+    width: 50px;
+    font-size: 1.9rem;
+}
+
+.btnC{
+    display: flex;
+    justify-content: center;
+    gap:10px;
+    
+}
+
+.btnA{
+       width: 100px;
+       height: 30px;
+} 
+.buttonA{
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+}
